@@ -1,0 +1,2429 @@
+{
+  "generated_at": "2026-12-01T16:46:03.226186+00:00",
+  "monthly_series": [
+    {
+      "month": "2021-01",
+      "mean_fill": 30.53,
+      "mean_fill_uncorrected": 31.21,
+      "pct_clamped_100": 5.38,
+      "pct_ge_80": 6.32,
+      "readings_corrected": 21119,
+      "readings_uncorrected": 23555,
+      "collections_corrected": 884,
+      "collections_uncorrected": 891
+    },
+    {
+      "month": "2021-02",
+      "mean_fill": 29.0,
+      "mean_fill_uncorrected": 29.32,
+      "pct_clamped_100": 2.55,
+      "pct_ge_80": 3.13,
+      "readings_corrected": 20319,
+      "readings_uncorrected": 22309,
+      "collections_corrected": 800,
+      "collections_uncorrected": 862
+    },
+    {
+      "month": "2021-03",
+      "mean_fill": 35.41,
+      "mean_fill_uncorrected": 35.49,
+      "pct_clamped_100": 5.05,
+      "pct_ge_80": 6.13,
+      "readings_corrected": 19457,
+      "readings_uncorrected": 21009,
+      "collections_corrected": 843,
+      "collections_uncorrected": 878
+    },
+    {
+      "month": "2021-04",
+      "mean_fill": 34.01,
+      "mean_fill_uncorrected": 34.08,
+      "pct_clamped_100": 3.76,
+      "pct_ge_80": 4.67,
+      "readings_corrected": 17519,
+      "readings_uncorrected": 18772,
+      "collections_corrected": 803,
+      "collections_uncorrected": 858
+    },
+    {
+      "month": "2021-05",
+      "mean_fill": 35.1,
+      "mean_fill_uncorrected": 35.14,
+      "pct_clamped_100": 4.2,
+      "pct_ge_80": 5.26,
+      "readings_corrected": 18494,
+      "readings_uncorrected": 19880,
+      "collections_corrected": 826,
+      "collections_uncorrected": 893
+    },
+    {
+      "month": "2021-06",
+      "mean_fill": 33.99,
+      "mean_fill_uncorrected": 34.38,
+      "pct_clamped_100": 3.84,
+      "pct_ge_80": 4.83,
+      "readings_corrected": 18189,
+      "readings_uncorrected": 19495,
+      "collections_corrected": 916,
+      "collections_uncorrected": 963
+    },
+    {
+      "month": "2021-07",
+      "mean_fill": 36.64,
+      "mean_fill_uncorrected": 36.93,
+      "pct_clamped_100": 4.89,
+      "pct_ge_80": 5.89,
+      "readings_corrected": 19758,
+      "readings_uncorrected": 21080,
+      "collections_corrected": 962,
+      "collections_uncorrected": 996
+    },
+    {
+      "month": "2021-08",
+      "mean_fill": 32.0,
+      "mean_fill_uncorrected": 32.17,
+      "pct_clamped_100": 4.03,
+      "pct_ge_80": 4.9,
+      "readings_corrected": 19481,
+      "readings_uncorrected": 20665,
+      "collections_corrected": 1140,
+      "collections_uncorrected": 1195
+    },
+    {
+      "month": "2021-09",
+      "mean_fill": 34.65,
+      "mean_fill_uncorrected": 34.78,
+      "pct_clamped_100": 4.0,
+      "pct_ge_80": 5.08,
+      "readings_corrected": 18904,
+      "readings_uncorrected": 19926,
+      "collections_corrected": 917,
+      "collections_uncorrected": 940
+    },
+    {
+      "month": "2021-10",
+      "mean_fill": 35.06,
+      "mean_fill_uncorrected": 35.17,
+      "pct_clamped_100": 4.3,
+      "pct_ge_80": 5.32,
+      "readings_corrected": 18949,
+      "readings_uncorrected": 20079,
+      "collections_corrected": 891,
+      "collections_uncorrected": 904
+    },
+    {
+      "month": "2021-11",
+      "mean_fill": 34.01,
+      "mean_fill_uncorrected": 34.23,
+      "pct_clamped_100": 4.2,
+      "pct_ge_80": 5.16,
+      "readings_corrected": 18077,
+      "readings_uncorrected": 19092,
+      "collections_corrected": 901,
+      "collections_uncorrected": 935
+    },
+    {
+      "month": "2021-12",
+      "mean_fill": 34.55,
+      "mean_fill_uncorrected": 34.62,
+      "pct_clamped_100": 4.53,
+      "pct_ge_80": 5.56,
+      "readings_corrected": 18903,
+      "readings_uncorrected": 19951,
+      "collections_corrected": 857,
+      "collections_uncorrected": 861
+    },
+    {
+      "month": "2022-01",
+      "mean_fill": 37.71,
+      "mean_fill_uncorrected": 37.87,
+      "pct_clamped_100": 7.04,
+      "pct_ge_80": 8.57,
+      "readings_corrected": 18982,
+      "readings_uncorrected": 20003,
+      "collections_corrected": 953,
+      "collections_uncorrected": 945
+    },
+    {
+      "month": "2022-02",
+      "mean_fill": 35.1,
+      "mean_fill_uncorrected": 35.32,
+      "pct_clamped_100": 4.98,
+      "pct_ge_80": 5.81,
+      "readings_corrected": 17371,
+      "readings_uncorrected": 18161,
+      "collections_corrected": 839,
+      "collections_uncorrected": 822
+    },
+    {
+      "month": "2022-03",
+      "mean_fill": 33.69,
+      "mean_fill_uncorrected": 34.17,
+      "pct_clamped_100": 3.89,
+      "pct_ge_80": 4.72,
+      "readings_corrected": 19113,
+      "readings_uncorrected": 20006,
+      "collections_corrected": 826,
+      "collections_uncorrected": 854
+    },
+    {
+      "month": "2022-04",
+      "mean_fill": 34.7,
+      "mean_fill_uncorrected": 35.02,
+      "pct_clamped_100": 4.58,
+      "pct_ge_80": 5.56,
+      "readings_corrected": 19267,
+      "readings_uncorrected": 20093,
+      "collections_corrected": 994,
+      "collections_uncorrected": 991
+    },
+    {
+      "month": "2022-05",
+      "mean_fill": 35.45,
+      "mean_fill_uncorrected": 35.62,
+      "pct_clamped_100": 4.61,
+      "pct_ge_80": 5.45,
+      "readings_corrected": 20373,
+      "readings_uncorrected": 21126,
+      "collections_corrected": 991,
+      "collections_uncorrected": 969
+    },
+    {
+      "month": "2022-06",
+      "mean_fill": 35.39,
+      "mean_fill_uncorrected": 35.28,
+      "pct_clamped_100": 4.18,
+      "pct_ge_80": 5.23,
+      "readings_corrected": 20122,
+      "readings_uncorrected": 20684,
+      "collections_corrected": 940,
+      "collections_uncorrected": 892
+    },
+    {
+      "month": "2022-07",
+      "mean_fill": 36.62,
+      "mean_fill_uncorrected": 36.51,
+      "pct_clamped_100": 4.8,
+      "pct_ge_80": 5.82,
+      "readings_corrected": 21627,
+      "readings_uncorrected": 22171,
+      "collections_corrected": 1031,
+      "collections_uncorrected": 1000
+    },
+    {
+      "month": "2022-08",
+      "mean_fill": 37.08,
+      "mean_fill_uncorrected": 37.15,
+      "pct_clamped_100": 4.94,
+      "pct_ge_80": 6.06,
+      "readings_corrected": 22185,
+      "readings_uncorrected": 22487,
+      "collections_corrected": 1067,
+      "collections_uncorrected": 1016
+    },
+    {
+      "month": "2022-09",
+      "mean_fill": 37.67,
+      "mean_fill_uncorrected": 38.09,
+      "pct_clamped_100": 5.13,
+      "pct_ge_80": 6.42,
+      "readings_corrected": 20941,
+      "readings_uncorrected": 21738,
+      "collections_corrected": 986,
+      "collections_uncorrected": 965
+    },
+    {
+      "month": "2022-10",
+      "mean_fill": 35.87,
+      "mean_fill_uncorrected": 35.96,
+      "pct_clamped_100": 4.3,
+      "pct_ge_80": 5.36,
+      "readings_corrected": 20427,
+      "readings_uncorrected": 20618,
+      "collections_corrected": 875,
+      "collections_uncorrected": 864
+    },
+    {
+      "month": "2022-11",
+      "mean_fill": 33.72,
+      "mean_fill_uncorrected": 33.79,
+      "pct_clamped_100": 3.58,
+      "pct_ge_80": 4.53,
+      "readings_corrected": 18483,
+      "readings_uncorrected": 18701,
+      "collections_corrected": 835,
+      "collections_uncorrected": 810
+    },
+    {
+      "month": "2022-12",
+      "mean_fill": 36.67,
+      "mean_fill_uncorrected": 36.64,
+      "pct_clamped_100": 5.4,
+      "pct_ge_80": 6.81,
+      "readings_corrected": 19762,
+      "readings_uncorrected": 19890,
+      "collections_corrected": 906,
+      "collections_uncorrected": 910
+    },
+    {
+      "month": "2023-01",
+      "mean_fill": 35.5,
+      "mean_fill_uncorrected": 33.99,
+      "pct_clamped_100": 5.2,
+      "pct_ge_80": 6.26,
+      "readings_corrected": 19595,
+      "readings_uncorrected": 20904,
+      "collections_corrected": 932,
+      "collections_uncorrected": 888
+    },
+    {
+      "month": "2023-02",
+      "mean_fill": 36.2,
+      "mean_fill_uncorrected": 36.9,
+      "pct_clamped_100": 5.46,
+      "pct_ge_80": 6.73,
+      "readings_corrected": 18812,
+      "readings_uncorrected": 20249,
+      "collections_corrected": 900,
+      "collections_uncorrected": 856
+    },
+    {
+      "month": "2023-03",
+      "mean_fill": 35.66,
+      "mean_fill_uncorrected": 37.09,
+      "pct_clamped_100": 4.74,
+      "pct_ge_80": 5.9,
+      "readings_corrected": 21206,
+      "readings_uncorrected": 22767,
+      "collections_corrected": 910,
+      "collections_uncorrected": 883
+    },
+    {
+      "month": "2023-04",
+      "mean_fill": 36.33,
+      "mean_fill_uncorrected": 36.37,
+      "pct_clamped_100": 5.34,
+      "pct_ge_80": 6.51,
+      "readings_corrected": 21518,
+      "readings_uncorrected": 23034,
+      "collections_corrected": 928,
+      "collections_uncorrected": 868
+    },
+    {
+      "month": "2023-05",
+      "mean_fill": 37.22,
+      "mean_fill_uncorrected": 37.34,
+      "pct_clamped_100": 6.69,
+      "pct_ge_80": 7.87,
+      "readings_corrected": 23539,
+      "readings_uncorrected": 24325,
+      "collections_corrected": 1023,
+      "collections_uncorrected": 974
+    },
+    {
+      "month": "2023-06",
+      "mean_fill": 42.58,
+      "mean_fill_uncorrected": 45.75,
+      "pct_clamped_100": 16.17,
+      "pct_ge_80": 17.79,
+      "readings_corrected": 36863,
+      "readings_uncorrected": 39295,
+      "collections_corrected": 1008,
+      "collections_uncorrected": 893
+    },
+    {
+      "month": "2023-07",
+      "mean_fill": 47.26,
+      "mean_fill_uncorrected": 51.41,
+      "pct_clamped_100": 19.76,
+      "pct_ge_80": 23.01,
+      "readings_corrected": 51397,
+      "readings_uncorrected": 56763,
+      "collections_corrected": 1139,
+      "collections_uncorrected": 1133
+    },
+    {
+      "month": "2023-08",
+      "mean_fill": 40.13,
+      "mean_fill_uncorrected": 40.74,
+      "pct_clamped_100": 6.86,
+      "pct_ge_80": 8.54,
+      "readings_corrected": 54622,
+      "readings_uncorrected": 56975,
+      "collections_corrected": 1151,
+      "collections_uncorrected": 1130
+    },
+    {
+      "month": "2023-09",
+      "mean_fill": 36.14,
+      "mean_fill_uncorrected": 36.14,
+      "pct_clamped_100": 4.82,
+      "pct_ge_80": 5.83,
+      "readings_corrected": 50734,
+      "readings_uncorrected": 50734,
+      "collections_corrected": 1066,
+      "collections_uncorrected": 1038
+    },
+    {
+      "month": "2023-10",
+      "mean_fill": 48.29,
+      "mean_fill_uncorrected": 48.29,
+      "pct_clamped_100": 9.04,
+      "pct_ge_80": 11.26,
+      "readings_corrected": 22482,
+      "readings_uncorrected": 22482,
+      "collections_corrected": 665,
+      "collections_uncorrected": 642
+    }
+  ],
+  "monthly_by_waste_type": [
+    {
+      "month": "2021-01",
+      "waste_type": "Mixed Packaging",
+      "mean_fill": 29.77,
+      "pct_clamped_100": 5.1,
+      "readings": 10281,
+      "collections": 441
+    },
+    {
+      "month": "2021-01",
+      "waste_type": "Paper & Cardboard",
+      "mean_fill": 31.25,
+      "pct_clamped_100": 5.66,
+      "readings": 10838,
+      "collections": 443
+    },
+    {
+      "month": "2021-02",
+      "waste_type": "Mixed Packaging",
+      "mean_fill": 31.16,
+      "pct_clamped_100": 3.33,
+      "readings": 9806,
+      "collections": 438
+    },
+    {
+      "month": "2021-02",
+      "waste_type": "Paper & Cardboard",
+      "mean_fill": 26.98,
+      "pct_clamped_100": 1.83,
+      "readings": 10513,
+      "collections": 362
+    },
+    {
+      "month": "2021-03",
+      "waste_type": "Mixed Packaging",
+      "mean_fill": 35.99,
+      "pct_clamped_100": 5.55,
+      "readings": 9336,
+      "collections": 458
+    },
+    {
+      "month": "2021-03",
+      "waste_type": "Paper & Cardboard",
+      "mean_fill": 34.87,
+      "pct_clamped_100": 4.59,
+      "readings": 10121,
+      "collections": 385
+    },
+    {
+      "month": "2021-04",
+      "waste_type": "Mixed Packaging",
+      "mean_fill": 34.23,
+      "pct_clamped_100": 3.76,
+      "readings": 8298,
+      "collections": 406
+    },
+    {
+      "month": "2021-04",
+      "waste_type": "Paper & Cardboard",
+      "mean_fill": 33.81,
+      "pct_clamped_100": 3.76,
+      "readings": 9221,
+      "collections": 397
+    },
+    {
+      "month": "2021-05",
+      "waste_type": "Mixed Packaging",
+      "mean_fill": 34.55,
+      "pct_clamped_100": 3.8,
+      "readings": 8681,
+      "collections": 397
+    },
+    {
+      "month": "2021-05",
+      "waste_type": "Paper & Cardboard",
+      "mean_fill": 35.58,
+      "pct_clamped_100": 4.54,
+      "readings": 9813,
+      "collections": 429
+    },
+    {
+      "month": "2021-06",
+      "waste_type": "Mixed Packaging",
+      "mean_fill": 33.76,
+      "pct_clamped_100": 3.26,
+      "readings": 8490,
+      "collections": 465
+    },
+    {
+      "month": "2021-06",
+      "waste_type": "Paper & Cardboard",
+      "mean_fill": 34.19,
+      "pct_clamped_100": 4.35,
+      "readings": 9699,
+      "collections": 451
+    },
+    {
+      "month": "2021-07",
+      "waste_type": "Mixed Packaging",
+      "mean_fill": 35.76,
+      "pct_clamped_100": 4.1,
+      "readings": 9350,
+      "collections": 516
+    },
+    {
+      "month": "2021-07",
+      "waste_type": "Paper & Cardboard",
+      "mean_fill": 37.43,
+      "pct_clamped_100": 5.61,
+      "readings": 10408,
+      "collections": 446
+    },
+    {
+      "month": "2021-08",
+      "waste_type": "Mixed Packaging",
+      "mean_fill": 31.23,
+      "pct_clamped_100": 3.48,
+      "readings": 9045,
+      "collections": 549
+    },
+    {
+      "month": "2021-08",
+      "waste_type": "Paper & Cardboard",
+      "mean_fill": 32.66,
+      "pct_clamped_100": 4.51,
+      "readings": 10436,
+      "collections": 591
+    },
+    {
+      "month": "2021-09",
+      "waste_type": "Mixed Packaging",
+      "mean_fill": 35.36,
+      "pct_clamped_100": 3.82,
+      "readings": 8983,
+      "collections": 449
+    },
+    {
+      "month": "2021-09",
+      "waste_type": "Paper & Cardboard",
+      "mean_fill": 34.02,
+      "pct_clamped_100": 4.16,
+      "readings": 9921,
+      "collections": 468
+    },
+    {
+      "month": "2021-10",
+      "waste_type": "Mixed Packaging",
+      "mean_fill": 35.51,
+      "pct_clamped_100": 4.58,
+      "readings": 9031,
+      "collections": 445
+    },
+    {
+      "month": "2021-10",
+      "waste_type": "Paper & Cardboard",
+      "mean_fill": 34.65,
+      "pct_clamped_100": 4.04,
+      "readings": 9918,
+      "collections": 446
+    },
+    {
+      "month": "2021-11",
+      "waste_type": "Mixed Packaging",
+      "mean_fill": 35.05,
+      "pct_clamped_100": 5.0,
+      "readings": 8838,
+      "collections": 473
+    },
+    {
+      "month": "2021-11",
+      "waste_type": "Paper & Cardboard",
+      "mean_fill": 33.01,
+      "pct_clamped_100": 3.44,
+      "readings": 9239,
+      "collections": 428
+    },
+    {
+      "month": "2021-12",
+      "waste_type": "Mixed Packaging",
+      "mean_fill": 35.77,
+      "pct_clamped_100": 4.49,
+      "readings": 9074,
+      "collections": 423
+    },
+    {
+      "month": "2021-12",
+      "waste_type": "Paper & Cardboard",
+      "mean_fill": 33.42,
+      "pct_clamped_100": 4.57,
+      "readings": 9829,
+      "collections": 434
+    },
+    {
+      "month": "2022-01",
+      "waste_type": "Mixed Packaging",
+      "mean_fill": 38.6,
+      "pct_clamped_100": 7.75,
+      "readings": 9288,
+      "collections": 477
+    },
+    {
+      "month": "2022-01",
+      "waste_type": "Paper & Cardboard",
+      "mean_fill": 36.85,
+      "pct_clamped_100": 6.35,
+      "readings": 9694,
+      "collections": 476
+    },
+    {
+      "month": "2022-02",
+      "waste_type": "Mixed Packaging",
+      "mean_fill": 35.63,
+      "pct_clamped_100": 5.54,
+      "readings": 8429,
+      "collections": 462
+    },
+    {
+      "month": "2022-02",
+      "waste_type": "Paper & Cardboard",
+      "mean_fill": 34.6,
+      "pct_clamped_100": 4.45,
+      "readings": 8942,
+      "collections": 377
+    },
+    {
+      "month": "2022-03",
+      "waste_type": "Mixed Packaging",
+      "mean_fill": 33.15,
+      "pct_clamped_100": 3.46,
+      "readings": 9026,
+      "collections": 454
+    },
+    {
+      "month": "2022-03",
+      "waste_type": "Paper & Cardboard",
+      "mean_fill": 34.18,
+      "pct_clamped_100": 4.28,
+      "readings": 10087,
+      "collections": 372
+    },
+    {
+      "month": "2022-04",
+      "waste_type": "Mixed Packaging",
+      "mean_fill": 34.71,
+      "pct_clamped_100": 4.21,
+      "readings": 9222,
+      "collections": 505
+    },
+    {
+      "month": "2022-04",
+      "waste_type": "Paper & Cardboard",
+      "mean_fill": 34.7,
+      "pct_clamped_100": 4.93,
+      "readings": 10045,
+      "collections": 489
+    },
+    {
+      "month": "2022-05",
+      "waste_type": "Mixed Packaging",
+      "mean_fill": 35.88,
+      "pct_clamped_100": 4.41,
+      "readings": 9813,
+      "collections": 496
+    },
+    {
+      "month": "2022-05",
+      "waste_type": "Paper & Cardboard",
+      "mean_fill": 35.05,
+      "pct_clamped_100": 4.79,
+      "readings": 10560,
+      "collections": 495
+    },
+    {
+      "month": "2022-06",
+      "waste_type": "Mixed Packaging",
+      "mean_fill": 34.83,
+      "pct_clamped_100": 3.6,
+      "readings": 9401,
+      "collections": 456
+    },
+    {
+      "month": "2022-06",
+      "waste_type": "Paper & Cardboard",
+      "mean_fill": 35.88,
+      "pct_clamped_100": 4.7,
+      "readings": 10721,
+      "collections": 484
+    },
+    {
+      "month": "2022-07",
+      "waste_type": "Mixed Packaging",
+      "mean_fill": 36.75,
+      "pct_clamped_100": 3.95,
+      "readings": 10336,
+      "collections": 529
+    },
+    {
+      "month": "2022-07",
+      "waste_type": "Paper & Cardboard",
+      "mean_fill": 36.49,
+      "pct_clamped_100": 5.58,
+      "readings": 11291,
+      "collections": 502
+    },
+    {
+      "month": "2022-08",
+      "waste_type": "Mixed Packaging",
+      "mean_fill": 37.97,
+      "pct_clamped_100": 4.8,
+      "readings": 10654,
+      "collections": 527
+    },
+    {
+      "month": "2022-08",
+      "waste_type": "Paper & Cardboard",
+      "mean_fill": 36.25,
+      "pct_clamped_100": 5.06,
+      "readings": 11531,
+      "collections": 540
+    },
+    {
+      "month": "2022-09",
+      "waste_type": "Mixed Packaging",
+      "mean_fill": 38.07,
+      "pct_clamped_100": 5.01,
+      "readings": 9865,
+      "collections": 499
+    },
+    {
+      "month": "2022-09",
+      "waste_type": "Paper & Cardboard",
+      "mean_fill": 37.3,
+      "pct_clamped_100": 5.25,
+      "readings": 11076,
+      "collections": 487
+    },
+    {
+      "month": "2022-10",
+      "waste_type": "Mixed Packaging",
+      "mean_fill": 37.68,
+      "pct_clamped_100": 5.19,
+      "readings": 9823,
+      "collections": 458
+    },
+    {
+      "month": "2022-10",
+      "waste_type": "Paper & Cardboard",
+      "mean_fill": 34.2,
+      "pct_clamped_100": 3.47,
+      "readings": 10604,
+      "collections": 417
+    },
+    {
+      "month": "2022-11",
+      "waste_type": "Mixed Packaging",
+      "mean_fill": 34.23,
+      "pct_clamped_100": 3.39,
+      "readings": 8812,
+      "collections": 408
+    },
+    {
+      "month": "2022-11",
+      "waste_type": "Paper & Cardboard",
+      "mean_fill": 33.26,
+      "pct_clamped_100": 3.74,
+      "readings": 9671,
+      "collections": 427
+    },
+    {
+      "month": "2022-12",
+      "waste_type": "Mixed Packaging",
+      "mean_fill": 36.6,
+      "pct_clamped_100": 5.11,
+      "readings": 9302,
+      "collections": 461
+    },
+    {
+      "month": "2022-12",
+      "waste_type": "Paper & Cardboard",
+      "mean_fill": 36.72,
+      "pct_clamped_100": 5.67,
+      "readings": 10460,
+      "collections": 445
+    },
+    {
+      "month": "2023-01",
+      "waste_type": "Mixed Packaging",
+      "mean_fill": 34.86,
+      "pct_clamped_100": 4.36,
+      "readings": 9351,
+      "collections": 473
+    },
+    {
+      "month": "2023-01",
+      "waste_type": "Paper & Cardboard",
+      "mean_fill": 36.09,
+      "pct_clamped_100": 5.95,
+      "readings": 10244,
+      "collections": 459
+    },
+    {
+      "month": "2023-02",
+      "waste_type": "Mixed Packaging",
+      "mean_fill": 37.21,
+      "pct_clamped_100": 5.36,
+      "readings": 9243,
+      "collections": 466
+    },
+    {
+      "month": "2023-02",
+      "waste_type": "Paper & Cardboard",
+      "mean_fill": 35.22,
+      "pct_clamped_100": 5.57,
+      "readings": 9569,
+      "collections": 434
+    },
+    {
+      "month": "2023-03",
+      "waste_type": "Mixed Packaging",
+      "mean_fill": 36.59,
+      "pct_clamped_100": 4.98,
+      "readings": 10237,
+      "collections": 468
+    },
+    {
+      "month": "2023-03",
+      "waste_type": "Paper & Cardboard",
+      "mean_fill": 34.8,
+      "pct_clamped_100": 4.52,
+      "readings": 10969,
+      "collections": 442
+    },
+    {
+      "month": "2023-04",
+      "waste_type": "Mixed Packaging",
+      "mean_fill": 37.42,
+      "pct_clamped_100": 5.54,
+      "readings": 10265,
+      "collections": 449
+    },
+    {
+      "month": "2023-04",
+      "waste_type": "Paper & Cardboard",
+      "mean_fill": 35.33,
+      "pct_clamped_100": 5.16,
+      "readings": 11253,
+      "collections": 479
+    },
+    {
+      "month": "2023-05",
+      "waste_type": "Mixed Packaging",
+      "mean_fill": 36.77,
+      "pct_clamped_100": 6.37,
+      "readings": 11342,
+      "collections": 523
+    },
+    {
+      "month": "2023-05",
+      "waste_type": "Paper & Cardboard",
+      "mean_fill": 37.63,
+      "pct_clamped_100": 6.99,
+      "readings": 12197,
+      "collections": 500
+    },
+    {
+      "month": "2023-06",
+      "waste_type": "Mixed Packaging",
+      "mean_fill": 43.23,
+      "pct_clamped_100": 16.34,
+      "readings": 19259,
+      "collections": 492
+    },
+    {
+      "month": "2023-06",
+      "waste_type": "Paper & Cardboard",
+      "mean_fill": 41.87,
+      "pct_clamped_100": 15.98,
+      "readings": 17604,
+      "collections": 516
+    },
+    {
+      "month": "2023-07",
+      "waste_type": "Mixed Packaging",
+      "mean_fill": 47.25,
+      "pct_clamped_100": 19.87,
+      "readings": 27505,
+      "collections": 580
+    },
+    {
+      "month": "2023-07",
+      "waste_type": "Paper & Cardboard",
+      "mean_fill": 47.27,
+      "pct_clamped_100": 19.63,
+      "readings": 23892,
+      "collections": 559
+    },
+    {
+      "month": "2023-08",
+      "waste_type": "Mixed Packaging",
+      "mean_fill": 39.45,
+      "pct_clamped_100": 5.8,
+      "readings": 29072,
+      "collections": 567
+    },
+    {
+      "month": "2023-08",
+      "waste_type": "Paper & Cardboard",
+      "mean_fill": 40.92,
+      "pct_clamped_100": 8.07,
+      "readings": 25550,
+      "collections": 584
+    },
+    {
+      "month": "2023-09",
+      "waste_type": "Mixed Packaging",
+      "mean_fill": 37.28,
+      "pct_clamped_100": 4.94,
+      "readings": 27956,
+      "collections": 538
+    },
+    {
+      "month": "2023-09",
+      "waste_type": "Paper & Cardboard",
+      "mean_fill": 34.74,
+      "pct_clamped_100": 4.68,
+      "readings": 22778,
+      "collections": 528
+    },
+    {
+      "month": "2023-10",
+      "waste_type": "Mixed Packaging",
+      "mean_fill": 49.25,
+      "pct_clamped_100": 9.53,
+      "readings": 13402,
+      "collections": 351
+    },
+    {
+      "month": "2023-10",
+      "waste_type": "Paper & Cardboard",
+      "mean_fill": 46.88,
+      "pct_clamped_100": 8.31,
+      "readings": 9080,
+      "collections": 314
+    }
+  ],
+  "dow_names": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri",
+    "Sat",
+    "Sun"
+  ],
+  "dow_hour_mean_fill": [
+    [
+      40.3,
+      39.6,
+      39.59,
+      39.56,
+      39.64,
+      39.06,
+      40.15,
+      41.09,
+      42.01,
+      43.05,
+      42.66,
+      43.36,
+      42.98,
+      42.88,
+      42.75,
+      43.75,
+      43.44,
+      42.05,
+      40.17,
+      37.33,
+      36.16,
+      34.69,
+      34.05,
+      34.32
+    ],
+    [
+      34.87,
+      35.32,
+      36.65,
+      36.78,
+      36.49,
+      36.23,
+      36.29,
+      36.84,
+      38.24,
+      38.45,
+      38.94,
+      39.1,
+      39.0,
+      38.88,
+      39.14,
+      40.07,
+      39.61,
+      38.23,
+      36.43,
+      34.62,
+      31.32,
+      30.91,
+      30.53,
+      30.11
+    ],
+    [
+      31.44,
+      31.9,
+      32.0,
+      32.42,
+      33.34,
+      32.19,
+      32.74,
+      33.51,
+      34.62,
+      35.19,
+      35.57,
+      35.92,
+      35.66,
+      35.43,
+      36.15,
+      36.66,
+      37.39,
+      37.46,
+      36.96,
+      36.27,
+      35.6,
+      34.38,
+      34.12,
+      34.24
+    ],
+    [
+      34.82,
+      33.92,
+      34.15,
+      34.3,
+      34.0,
+      34.05,
+      34.67,
+      34.77,
+      36.71,
+      37.2,
+      37.65,
+      37.91,
+      38.38,
+      36.84,
+      38.1,
+      39.1,
+      38.88,
+      39.56,
+      37.83,
+      37.47,
+      36.78,
+      35.48,
+      34.98,
+      35.45
+    ],
+    [
+      35.56,
+      35.89,
+      35.22,
+      35.23,
+      35.71,
+      35.58,
+      36.02,
+      36.76,
+      37.81,
+      38.43,
+      39.46,
+      39.4,
+      39.59,
+      39.15,
+      39.52,
+      40.28,
+      40.39,
+      39.27,
+      36.27,
+      34.77,
+      32.61,
+      31.3,
+      30.74,
+      31.6
+    ],
+    [
+      32.42,
+      32.36,
+      32.7,
+      32.67,
+      32.36,
+      32.88,
+      32.88,
+      32.54,
+      32.8,
+      34.2,
+      33.85,
+      35.28,
+      34.21,
+      34.94,
+      35.08,
+      35.47,
+      36.28,
+      37.39,
+      37.91,
+      38.58,
+      37.39,
+      36.62,
+      37.39,
+      36.22
+    ],
+    [
+      36.5,
+      36.3,
+      36.23,
+      35.03,
+      35.05,
+      35.95,
+      35.75,
+      36.16,
+      36.94,
+      38.03,
+      38.88,
+      39.56,
+      39.81,
+      39.01,
+      38.96,
+      38.95,
+      40.44,
+      40.77,
+      41.97,
+      41.88,
+      42.39,
+      41.86,
+      40.51,
+      40.52
+    ]
+  ],
+  "dow_hour_clamped_pct": [
+    [
+      7.82,
+      7.46,
+      7.45,
+      7.45,
+      7.28,
+      7.37,
+      8.06,
+      8.54,
+      8.48,
+      9.19,
+      8.49,
+      8.34,
+      7.79,
+      8.24,
+      8.1,
+      8.94,
+      8.65,
+      8.81,
+      8.69,
+      7.15,
+      7.0,
+      6.5,
+      5.87,
+      6.46
+    ],
+    [
+      6.03,
+      6.34,
+      6.89,
+      6.55,
+      6.56,
+      6.51,
+      6.92,
+      7.11,
+      7.42,
+      6.67,
+      7.45,
+      7.19,
+      6.78,
+      7.0,
+      7.48,
+      7.67,
+      7.86,
+      7.55,
+      7.05,
+      6.61,
+      5.45,
+      5.62,
+      4.73,
+      4.82
+    ],
+    [
+      5.15,
+      5.13,
+      5.03,
+      5.23,
+      6.21,
+      5.53,
+      5.72,
+      5.8,
+      5.97,
+      5.95,
+      5.64,
+      5.69,
+      5.58,
+      5.6,
+      5.06,
+      5.64,
+      6.19,
+      6.04,
+      6.67,
+      5.93,
+      6.14,
+      5.49,
+      4.74,
+      5.12
+    ],
+    [
+      5.39,
+      4.83,
+      5.26,
+      5.16,
+      5.28,
+      5.72,
+      5.86,
+      5.57,
+      6.26,
+      6.18,
+      6.07,
+      5.94,
+      6.46,
+      5.48,
+      5.98,
+      6.81,
+      6.66,
+      7.02,
+      6.85,
+      6.49,
+      6.28,
+      6.05,
+      5.96,
+      6.28
+    ],
+    [
+      5.85,
+      6.54,
+      5.52,
+      6.27,
+      6.41,
+      6.25,
+      6.56,
+      6.77,
+      6.61,
+      6.32,
+      7.35,
+      6.97,
+      7.39,
+      6.72,
+      6.99,
+      6.9,
+      7.43,
+      7.78,
+      7.07,
+      6.92,
+      5.98,
+      5.38,
+      5.22,
+      5.01
+    ],
+    [
+      5.37,
+      5.45,
+      5.45,
+      5.71,
+      5.28,
+      5.27,
+      5.86,
+      5.27,
+      5.37,
+      5.06,
+      5.16,
+      6.02,
+      4.92,
+      5.48,
+      5.85,
+      5.17,
+      5.58,
+      6.11,
+      6.68,
+      6.6,
+      6.48,
+      5.74,
+      6.56,
+      6.39
+    ],
+    [
+      6.37,
+      6.69,
+      6.5,
+      5.7,
+      5.71,
+      6.16,
+      6.26,
+      6.36,
+      6.39,
+      6.22,
+      5.96,
+      7.03,
+      6.66,
+      6.86,
+      6.36,
+      6.53,
+      6.97,
+      6.55,
+      8.0,
+      8.36,
+      8.33,
+      8.01,
+      7.97,
+      7.63
+    ]
+  ],
+  "dow_hour_counts": [
+    [
+      3889,
+      3795,
+      3801,
+      3787,
+      3694,
+      3744,
+      3747,
+      3944,
+      4482,
+      4974,
+      5511,
+      5717,
+      5856,
+      5888,
+      5578,
+      5548,
+      5596,
+      5742,
+      5698,
+      5815,
+      5487,
+      5157,
+      4886,
+      4472
+    ],
+    [
+      4197,
+      4008,
+      3773,
+      3693,
+      3642,
+      3733,
+      3613,
+      3923,
+      4326,
+      4948,
+      5344,
+      5633,
+      5695,
+      5385,
+      5537,
+      5321,
+      5334,
+      5486,
+      5601,
+      5597,
+      5503,
+      5093,
+      4669,
+      4419
+    ],
+    [
+      3979,
+      3802,
+      3657,
+      3612,
+      3576,
+      3544,
+      3670,
+      3727,
+      4235,
+      4755,
+      5209,
+      5462,
+      5572,
+      5217,
+      5378,
+      5217,
+      5186,
+      5129,
+      5263,
+      5079,
+      4742,
+      4574,
+      4176,
+      3981
+    ],
+    [
+      3785,
+      3707,
+      3666,
+      3546,
+      3578,
+      3670,
+      3653,
+      3929,
+      4230,
+      4722,
+      5209,
+      5472,
+      5587,
+      5416,
+      5318,
+      5363,
+      5357,
+      5268,
+      5213,
+      5011,
+      4969,
+      4646,
+      4399,
+      3936
+    ],
+    [
+      3831,
+      3701,
+      3734,
+      3587,
+      3620,
+      3682,
+      3840,
+      4003,
+      4296,
+      4940,
+      5500,
+      5669,
+      5738,
+      5717,
+      5533,
+      5634,
+      5544,
+      5680,
+      5886,
+      5795,
+      5602,
+      5060,
+      4770,
+      4390
+    ],
+    [
+      4170,
+      3832,
+      3653,
+      3696,
+      3598,
+      3665,
+      3753,
+      3911,
+      4415,
+      5001,
+      5560,
+      5864,
+      6278,
+      6035,
+      5757,
+      5670,
+      5587,
+      5501,
+      5299,
+      5028,
+      4646,
+      4375,
+      4206,
+      3975
+    ],
+    [
+      3849,
+      3708,
+      3694,
+      3792,
+      3730,
+      3588,
+      3624,
+      3741,
+      4068,
+      4778,
+      5266,
+      5801,
+      5977,
+      5672,
+      5491,
+      5451,
+      5295,
+      5174,
+      5002,
+      4782,
+      4624,
+      4383,
+      4205,
+      3995
+    ]
+  ],
+  "dow_summary": [
+    {
+      "day_index": 0,
+      "day": "Mon",
+      "mean_fill": 40.33,
+      "pct_clamped_100": 7.88,
+      "readings": 116808,
+      "collections": 6813
+    },
+    {
+      "day_index": 1,
+      "day": "Tue",
+      "mean_fill": 36.47,
+      "pct_clamped_100": 6.71,
+      "readings": 114473,
+      "collections": 7455
+    },
+    {
+      "day_index": 2,
+      "day": "Wed",
+      "mean_fill": 34.88,
+      "pct_clamped_100": 5.66,
+      "readings": 108742,
+      "collections": 2822
+    },
+    {
+      "day_index": 3,
+      "day": "Thu",
+      "mean_fill": 36.64,
+      "pct_clamped_100": 6.06,
+      "readings": 109650,
+      "collections": 2972
+    },
+    {
+      "day_index": 4,
+      "day": "Fri",
+      "mean_fill": 36.72,
+      "pct_clamped_100": 6.57,
+      "readings": 115752,
+      "collections": 7276
+    },
+    {
+      "day_index": 5,
+      "day": "Sat",
+      "mean_fill": 34.94,
+      "pct_clamped_100": 5.7,
+      "readings": 113475,
+      "collections": 3856
+    },
+    {
+      "day_index": 6,
+      "day": "Sun",
+      "mean_fill": 38.88,
+      "pct_clamped_100": 6.84,
+      "readings": 109690,
+      "collections": 511
+    }
+  ],
+  "hourly_collection_counts": [
+    502,
+    211,
+    115,
+    72,
+    66,
+    98,
+    314,
+    443,
+    582,
+    702,
+    694,
+    601,
+    517,
+    420,
+    458,
+    721,
+    2049,
+    3739,
+    4386,
+    4484,
+    3911,
+    3225,
+    2199,
+    1196
+  ],
+  "fill_histogram": [
+    {
+      "fill": 0,
+      "count_corrected": 21373,
+      "count_uncorrected": 24067,
+      "is_clamping_gap": false
+    },
+    {
+      "fill": 1,
+      "count_corrected": 16109,
+      "count_uncorrected": 16684,
+      "is_clamping_gap": false
+    },
+    {
+      "fill": 2,
+      "count_corrected": 8790,
+      "count_uncorrected": 9094,
+      "is_clamping_gap": false
+    },
+    {
+      "fill": 3,
+      "count_corrected": 18626,
+      "count_uncorrected": 19243,
+      "is_clamping_gap": false
+    },
+    {
+      "fill": 4,
+      "count_corrected": 16599,
+      "count_uncorrected": 17207,
+      "is_clamping_gap": false
+    },
+    {
+      "fill": 5,
+      "count_corrected": 7769,
+      "count_uncorrected": 8046,
+      "is_clamping_gap": false
+    },
+    {
+      "fill": 6,
+      "count_corrected": 13351,
+      "count_uncorrected": 13843,
+      "is_clamping_gap": false
+    },
+    {
+      "fill": 7,
+      "count_corrected": 7125,
+      "count_uncorrected": 7439,
+      "is_clamping_gap": false
+    },
+    {
+      "fill": 8,
+      "count_corrected": 16375,
+      "count_uncorrected": 16924,
+      "is_clamping_gap": false
+    },
+    {
+      "fill": 9,
+      "count_corrected": 49299,
+      "count_uncorrected": 50787,
+      "is_clamping_gap": false
+    },
+    {
+      "fill": 10,
+      "count_corrected": 4637,
+      "count_uncorrected": 4909,
+      "is_clamping_gap": false
+    },
+    {
+      "fill": 11,
+      "count_corrected": 12329,
+      "count_uncorrected": 12983,
+      "is_clamping_gap": false
+    },
+    {
+      "fill": 12,
+      "count_corrected": 10264,
+      "count_uncorrected": 10640,
+      "is_clamping_gap": false
+    },
+    {
+      "fill": 13,
+      "count_corrected": 6541,
+      "count_uncorrected": 6749,
+      "is_clamping_gap": false
+    },
+    {
+      "fill": 14,
+      "count_corrected": 9222,
+      "count_uncorrected": 9500,
+      "is_clamping_gap": false
+    },
+    {
+      "fill": 15,
+      "count_corrected": 3282,
+      "count_uncorrected": 3434,
+      "is_clamping_gap": false
+    },
+    {
+      "fill": 16,
+      "count_corrected": 5294,
+      "count_uncorrected": 5568,
+      "is_clamping_gap": false
+    },
+    {
+      "fill": 17,
+      "count_corrected": 5100,
+      "count_uncorrected": 5480,
+      "is_clamping_gap": false
+    },
+    {
+      "fill": 18,
+      "count_corrected": 3884,
+      "count_uncorrected": 4110,
+      "is_clamping_gap": false
+    },
+    {
+      "fill": 19,
+      "count_corrected": 7152,
+      "count_uncorrected": 7679,
+      "is_clamping_gap": false
+    },
+    {
+      "fill": 20,
+      "count_corrected": 7544,
+      "count_uncorrected": 8092,
+      "is_clamping_gap": false
+    },
+    {
+      "fill": 21,
+      "count_corrected": 3579,
+      "count_uncorrected": 3757,
+      "is_clamping_gap": false
+    },
+    {
+      "fill": 22,
+      "count_corrected": 6134,
+      "count_uncorrected": 6398,
+      "is_clamping_gap": false
+    },
+    {
+      "fill": 23,
+      "count_corrected": 3034,
+      "count_uncorrected": 3186,
+      "is_clamping_gap": false
+    },
+    {
+      "fill": 24,
+      "count_corrected": 5898,
+      "count_uncorrected": 6162,
+      "is_clamping_gap": false
+    },
+    {
+      "fill": 25,
+      "count_corrected": 7193,
+      "count_uncorrected": 7527,
+      "is_clamping_gap": false
+    },
+    {
+      "fill": 26,
+      "count_corrected": 4661,
+      "count_uncorrected": 4805,
+      "is_clamping_gap": false
+    },
+    {
+      "fill": 27,
+      "count_corrected": 11453,
+      "count_uncorrected": 11836,
+      "is_clamping_gap": false
+    },
+    {
+      "fill": 28,
+      "count_corrected": 14903,
+      "count_uncorrected": 15410,
+      "is_clamping_gap": false
+    },
+    {
+      "fill": 29,
+      "count_corrected": 24952,
+      "count_uncorrected": 25693,
+      "is_clamping_gap": false
+    },
+    {
+      "fill": 30,
+      "count_corrected": 22866,
+      "count_uncorrected": 23588,
+      "is_clamping_gap": false
+    },
+    {
+      "fill": 31,
+      "count_corrected": 10926,
+      "count_uncorrected": 11221,
+      "is_clamping_gap": false
+    },
+    {
+      "fill": 32,
+      "count_corrected": 19322,
+      "count_uncorrected": 20052,
+      "is_clamping_gap": false
+    },
+    {
+      "fill": 33,
+      "count_corrected": 20432,
+      "count_uncorrected": 21024,
+      "is_clamping_gap": false
+    },
+    {
+      "fill": 34,
+      "count_corrected": 11401,
+      "count_uncorrected": 11802,
+      "is_clamping_gap": false
+    },
+    {
+      "fill": 35,
+      "count_corrected": 20809,
+      "count_uncorrected": 21567,
+      "is_clamping_gap": false
+    },
+    {
+      "fill": 36,
+      "count_corrected": 10032,
+      "count_uncorrected": 10408,
+      "is_clamping_gap": false
+    },
+    {
+      "fill": 37,
+      "count_corrected": 22963,
+      "count_uncorrected": 23854,
+      "is_clamping_gap": false
+    },
+    {
+      "fill": 38,
+      "count_corrected": 50190,
+      "count_uncorrected": 52219,
+      "is_clamping_gap": false
+    },
+    {
+      "fill": 39,
+      "count_corrected": 2122,
+      "count_uncorrected": 2212,
+      "is_clamping_gap": false
+    },
+    {
+      "fill": 40,
+      "count_corrected": 3278,
+      "count_uncorrected": 3384,
+      "is_clamping_gap": false
+    },
+    {
+      "fill": 41,
+      "count_corrected": 3610,
+      "count_uncorrected": 3761,
+      "is_clamping_gap": false
+    },
+    {
+      "fill": 42,
+      "count_corrected": 2671,
+      "count_uncorrected": 2766,
+      "is_clamping_gap": false
+    },
+    {
+      "fill": 43,
+      "count_corrected": 4345,
+      "count_uncorrected": 4581,
+      "is_clamping_gap": false
+    },
+    {
+      "fill": 44,
+      "count_corrected": 5022,
+      "count_uncorrected": 5143,
+      "is_clamping_gap": false
+    },
+    {
+      "fill": 45,
+      "count_corrected": 4978,
+      "count_uncorrected": 5135,
+      "is_clamping_gap": false
+    },
+    {
+      "fill": 46,
+      "count_corrected": 4593,
+      "count_uncorrected": 4814,
+      "is_clamping_gap": false
+    },
+    {
+      "fill": 47,
+      "count_corrected": 2739,
+      "count_uncorrected": 2851,
+      "is_clamping_gap": false
+    },
+    {
+      "fill": 48,
+      "count_corrected": 5645,
+      "count_uncorrected": 5787,
+      "is_clamping_gap": false
+    },
+    {
+      "fill": 49,
+      "count_corrected": 2822,
+      "count_uncorrected": 2894,
+      "is_clamping_gap": false
+    },
+    {
+      "fill": 50,
+      "count_corrected": 5419,
+      "count_uncorrected": 5612,
+      "is_clamping_gap": false
+    },
+    {
+      "fill": 51,
+      "count_corrected": 5344,
+      "count_uncorrected": 5488,
+      "is_clamping_gap": false
+    },
+    {
+      "fill": 52,
+      "count_corrected": 3085,
+      "count_uncorrected": 3196,
+      "is_clamping_gap": false
+    },
+    {
+      "fill": 53,
+      "count_corrected": 6243,
+      "count_uncorrected": 6424,
+      "is_clamping_gap": false
+    },
+    {
+      "fill": 54,
+      "count_corrected": 5733,
+      "count_uncorrected": 5936,
+      "is_clamping_gap": false
+    },
+    {
+      "fill": 55,
+      "count_corrected": 3027,
+      "count_uncorrected": 3133,
+      "is_clamping_gap": false
+    },
+    {
+      "fill": 56,
+      "count_corrected": 5829,
+      "count_uncorrected": 6023,
+      "is_clamping_gap": false
+    },
+    {
+      "fill": 57,
+      "count_corrected": 2905,
+      "count_uncorrected": 2997,
+      "is_clamping_gap": false
+    },
+    {
+      "fill": 58,
+      "count_corrected": 5316,
+      "count_uncorrected": 5486,
+      "is_clamping_gap": false
+    },
+    {
+      "fill": 59,
+      "count_corrected": 4897,
+      "count_uncorrected": 5052,
+      "is_clamping_gap": false
+    },
+    {
+      "fill": 60,
+      "count_corrected": 2622,
+      "count_uncorrected": 2693,
+      "is_clamping_gap": false
+    },
+    {
+      "fill": 61,
+      "count_corrected": 4615,
+      "count_uncorrected": 4746,
+      "is_clamping_gap": false
+    },
+    {
+      "fill": 62,
+      "count_corrected": 5084,
+      "count_uncorrected": 5252,
+      "is_clamping_gap": false
+    },
+    {
+      "fill": 63,
+      "count_corrected": 5962,
+      "count_uncorrected": 6090,
+      "is_clamping_gap": false
+    },
+    {
+      "fill": 64,
+      "count_corrected": 9814,
+      "count_uncorrected": 10043,
+      "is_clamping_gap": false
+    },
+    {
+      "fill": 65,
+      "count_corrected": 4929,
+      "count_uncorrected": 5062,
+      "is_clamping_gap": false
+    },
+    {
+      "fill": 66,
+      "count_corrected": 8970,
+      "count_uncorrected": 9196,
+      "is_clamping_gap": false
+    },
+    {
+      "fill": 67,
+      "count_corrected": 8455,
+      "count_uncorrected": 8735,
+      "is_clamping_gap": false
+    },
+    {
+      "fill": 68,
+      "count_corrected": 4334,
+      "count_uncorrected": 4485,
+      "is_clamping_gap": false
+    },
+    {
+      "fill": 69,
+      "count_corrected": 7536,
+      "count_uncorrected": 7822,
+      "is_clamping_gap": false
+    },
+    {
+      "fill": 70,
+      "count_corrected": 7106,
+      "count_uncorrected": 7369,
+      "is_clamping_gap": false
+    },
+    {
+      "fill": 71,
+      "count_corrected": 3645,
+      "count_uncorrected": 3771,
+      "is_clamping_gap": false
+    },
+    {
+      "fill": 72,
+      "count_corrected": 6476,
+      "count_uncorrected": 6712,
+      "is_clamping_gap": false
+    },
+    {
+      "fill": 73,
+      "count_corrected": 3572,
+      "count_uncorrected": 3703,
+      "is_clamping_gap": false
+    },
+    {
+      "fill": 74,
+      "count_corrected": 6313,
+      "count_uncorrected": 6578,
+      "is_clamping_gap": false
+    },
+    {
+      "fill": 75,
+      "count_corrected": 6358,
+      "count_uncorrected": 6692,
+      "is_clamping_gap": false
+    },
+    {
+      "fill": 76,
+      "count_corrected": 3283,
+      "count_uncorrected": 3422,
+      "is_clamping_gap": false
+    },
+    {
+      "fill": 77,
+      "count_corrected": 6966,
+      "count_uncorrected": 7202,
+      "is_clamping_gap": false
+    },
+    {
+      "fill": 78,
+      "count_corrected": 3773,
+      "count_uncorrected": 3883,
+      "is_clamping_gap": false
+    },
+    {
+      "fill": 79,
+      "count_corrected": 6298,
+      "count_uncorrected": 6564,
+      "is_clamping_gap": false
+    },
+    {
+      "fill": 80,
+      "count_corrected": 5684,
+      "count_uncorrected": 6071,
+      "is_clamping_gap": false
+    },
+    {
+      "fill": 81,
+      "count_corrected": 3918,
+      "count_uncorrected": 4481,
+      "is_clamping_gap": false
+    },
+    {
+      "fill": 82,
+      "count_corrected": 337,
+      "count_uncorrected": 338,
+      "is_clamping_gap": false
+    },
+    {
+      "fill": 83,
+      "count_corrected": 250,
+      "count_uncorrected": 255,
+      "is_clamping_gap": false
+    },
+    {
+      "fill": 84,
+      "count_corrected": 0,
+      "count_uncorrected": 0,
+      "is_clamping_gap": true
+    },
+    {
+      "fill": 85,
+      "count_corrected": 0,
+      "count_uncorrected": 0,
+      "is_clamping_gap": true
+    },
+    {
+      "fill": 86,
+      "count_corrected": 0,
+      "count_uncorrected": 0,
+      "is_clamping_gap": true
+    },
+    {
+      "fill": 87,
+      "count_corrected": 0,
+      "count_uncorrected": 0,
+      "is_clamping_gap": true
+    },
+    {
+      "fill": 88,
+      "count_corrected": 0,
+      "count_uncorrected": 0,
+      "is_clamping_gap": true
+    },
+    {
+      "fill": 89,
+      "count_corrected": 0,
+      "count_uncorrected": 0,
+      "is_clamping_gap": true
+    },
+    {
+      "fill": 90,
+      "count_corrected": 0,
+      "count_uncorrected": 0,
+      "is_clamping_gap": true
+    },
+    {
+      "fill": 91,
+      "count_corrected": 0,
+      "count_uncorrected": 0,
+      "is_clamping_gap": true
+    },
+    {
+      "fill": 92,
+      "count_corrected": 0,
+      "count_uncorrected": 0,
+      "is_clamping_gap": true
+    },
+    {
+      "fill": 93,
+      "count_corrected": 0,
+      "count_uncorrected": 0,
+      "is_clamping_gap": true
+    },
+    {
+      "fill": 94,
+      "count_corrected": 0,
+      "count_uncorrected": 0,
+      "is_clamping_gap": true
+    },
+    {
+      "fill": 95,
+      "count_corrected": 0,
+      "count_uncorrected": 0,
+      "is_clamping_gap": true
+    },
+    {
+      "fill": 96,
+      "count_corrected": 0,
+      "count_uncorrected": 0,
+      "is_clamping_gap": true
+    },
+    {
+      "fill": 97,
+      "count_corrected": 0,
+      "count_uncorrected": 0,
+      "is_clamping_gap": true
+    },
+    {
+      "fill": 98,
+      "count_corrected": 0,
+      "count_uncorrected": 0,
+      "is_clamping_gap": true
+    },
+    {
+      "fill": 99,
+      "count_corrected": 0,
+      "count_uncorrected": 0,
+      "is_clamping_gap": true
+    },
+    {
+      "fill": 100,
+      "count_corrected": 51254,
+      "count_uncorrected": 62192,
+      "is_clamping_gap": false
+    }
+  ],
+  "avg_dist_distribution": [
+    {
+      "bin": "0-5",
+      "corrected": 6,
+      "uncorrected": 49
+    },
+    {
+      "bin": "5-10",
+      "corrected": 15,
+      "uncorrected": 65
+    },
+    {
+      "bin": "10-15",
+      "corrected": 14,
+      "uncorrected": 85
+    },
+    {
+      "bin": "15-20",
+      "corrected": 29,
+      "uncorrected": 126
+    },
+    {
+      "bin": "20-25",
+      "corrected": 29,
+      "uncorrected": 141
+    },
+    {
+      "bin": "25-30",
+      "corrected": 30,
+      "uncorrected": 204
+    },
+    {
+      "bin": "30-35",
+      "corrected": 38,
+      "uncorrected": 264
+    },
+    {
+      "bin": "35-40",
+      "corrected": 82,
+      "uncorrected": 332
+    },
+    {
+      "bin": "40-45",
+      "corrected": 127,
+      "uncorrected": 394
+    },
+    {
+      "bin": "45-50",
+      "corrected": 197,
+      "uncorrected": 477
+    },
+    {
+      "bin": "50-55",
+      "corrected": 258,
+      "uncorrected": 581
+    },
+    {
+      "bin": "55-60",
+      "corrected": 377,
+      "uncorrected": 802
+    },
+    {
+      "bin": "60-65",
+      "corrected": 586,
+      "uncorrected": 973
+    },
+    {
+      "bin": "65-70",
+      "corrected": 972,
+      "uncorrected": 1276
+    },
+    {
+      "bin": "70-75",
+      "corrected": 2087,
+      "uncorrected": 1745
+    },
+    {
+      "bin": "75-80",
+      "corrected": 2979,
+      "uncorrected": 2574
+    },
+    {
+      "bin": "80-85",
+      "corrected": 4070,
+      "uncorrected": 3583
+    },
+    {
+      "bin": "85-90",
+      "corrected": 5333,
+      "uncorrected": 4816
+    },
+    {
+      "bin": "90-95",
+      "corrected": 5395,
+      "uncorrected": 4887
+    },
+    {
+      "bin": "95-100",
+      "corrected": 8604,
+      "uncorrected": 7661
+    }
+  ],
+  "spearman_distribution": [
+    {
+      "bin": "-100..-90",
+      "corrected": 16,
+      "uncorrected": 48
+    },
+    {
+      "bin": "-90..-80",
+      "corrected": 14,
+      "uncorrected": 56
+    },
+    {
+      "bin": "-80..-70",
+      "corrected": 22,
+      "uncorrected": 97
+    },
+    {
+      "bin": "-70..-60",
+      "corrected": 21,
+      "uncorrected": 127
+    },
+    {
+      "bin": "-60..-50",
+      "corrected": 21,
+      "uncorrected": 144
+    },
+    {
+      "bin": "-50..-40",
+      "corrected": 26,
+      "uncorrected": 144
+    },
+    {
+      "bin": "-40..-30",
+      "corrected": 41,
+      "uncorrected": 119
+    },
+    {
+      "bin": "-30..-20",
+      "corrected": 59,
+      "uncorrected": 134
+    },
+    {
+      "bin": "-20..-10",
+      "corrected": 77,
+      "uncorrected": 168
+    },
+    {
+      "bin": "-10..0",
+      "corrected": 120,
+      "uncorrected": 195
+    },
+    {
+      "bin": "0..10",
+      "corrected": 506,
+      "uncorrected": 1035
+    },
+    {
+      "bin": "10..20",
+      "corrected": 257,
+      "uncorrected": 296
+    },
+    {
+      "bin": "20..30",
+      "corrected": 352,
+      "uncorrected": 466
+    },
+    {
+      "bin": "30..40",
+      "corrected": 564,
+      "uncorrected": 701
+    },
+    {
+      "bin": "40..50",
+      "corrected": 826,
+      "uncorrected": 1053
+    },
+    {
+      "bin": "50..60",
+      "corrected": 1461,
+      "uncorrected": 1821
+    },
+    {
+      "bin": "60..70",
+      "corrected": 2789,
+      "uncorrected": 2853
+    },
+    {
+      "bin": "70..80",
+      "corrected": 4947,
+      "uncorrected": 4798
+    },
+    {
+      "bin": "80..90",
+      "corrected": 9701,
+      "uncorrected": 8768
+    },
+    {
+      "bin": "90..100",
+      "corrected": 9408,
+      "uncorrected": 8012
+    }
+  ],
+  "collection_interval_distribution": [
+    {
+      "bin": "0-2d",
+      "corrected": 1785,
+      "uncorrected": 237
+    },
+    {
+      "bin": "2-4d",
+      "corrected": 2480,
+      "uncorrected": 2327
+    },
+    {
+      "bin": "4-7d",
+      "corrected": 5460,
+      "uncorrected": 6030
+    },
+    {
+      "bin": "7-10d",
+      "corrected": 5192,
+      "uncorrected": 5625
+    },
+    {
+      "bin": "10-14d",
+      "corrected": 6368,
+      "uncorrected": 6536
+    },
+    {
+      "bin": "14-21d",
+      "corrected": 5247,
+      "uncorrected": 5398
+    },
+    {
+      "bin": "21-30d",
+      "corrected": 2706,
+      "uncorrected": 2751
+    },
+    {
+      "bin": "30-60d",
+      "corrected": 1706,
+      "uncorrected": 1841
+    },
+    {
+      "bin": "60d+",
+      "corrected": 277,
+      "uncorrected": 290
+    }
+  ]
+}

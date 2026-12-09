@@ -1,0 +1,26 @@
+@'
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Visual Studio
+.vs/
+
+# Node.js
+node_modules/
+.next/
+dist/
+build/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# System
+.DS_Store
+Thumbs.db
+'@ | Set-Content .gitignore

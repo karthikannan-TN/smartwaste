@@ -1,0 +1,233 @@
+{
+  "total_raw_files": 1939,
+  "total_containers": 484,
+  "unique_sites": 244,
+  "co_located_sites": 239,
+  "solo_sites": 5,
+  "triple_sites": 1,
+  "corrected": {
+    "total_fill_rows_raw": 788595,
+    "total_fill_rows_clean": 788590,
+    "total_recs_rows": 31705,
+    "duplicate_timestamps_resolved": 5,
+    "duplicate_timestamp_details": [
+      {
+        "container_id": 3292,
+        "timestamp": "2022-05-08 11:55:00",
+        "values": [
+          28,
+          9
+        ]
+      },
+      {
+        "container_id": 5642,
+        "timestamp": "2022-05-08 11:48:00",
+        "values": [
+          71,
+          52
+        ]
+      },
+      {
+        "container_id": 5931,
+        "timestamp": "2022-05-29 13:30:00",
+        "values": [
+          20,
+          0
+        ]
+      },
+      {
+        "container_id": 10167,
+        "timestamp": "2022-08-21 11:36:00",
+        "values": [
+          0,
+          32
+        ]
+      },
+      {
+        "container_id": 12696,
+        "timestamp": "2023-05-14 15:31:00",
+        "values": [
+          19,
+          46
+        ]
+      }
+    ],
+    "oob_end_pointer_count": 443,
+    "cidx_non_monotonic_transitions": 1988,
+    "cidx_non_monotonic_containers": 325,
+    "cidx_gaps": 2779,
+    "null_cidx_rows": 16623,
+    "null_max_min_mean_rows": 17100,
+    "null_trailing_max_min_rows": 477,
+    "null_trailing_max_min_containers": 36,
+    "null_recs_metrics_rows": 477,
+    "no_missing_recs_metrics_containers": [
+      7147,
+      10085,
+      10166,
+      10178,
+      10179,
+      10194,
+      18700
+    ],
+    "gaps_gt_7d": 226,
+    "gaps_gt_30d": 36,
+    "flatline_runs_ge_50": 107,
+    "max_flatline_run": 1192,
+    "max_flatline_cid": 21926,
+    "unlogged_drops_ge_30pp": 28120,
+    "total_rec0_transitions": 756935,
+    "prefix_truncated_containers": 52,
+    "prefix_truncated_rows_dropped": 40429,
+    "starts_with_rec1_count": 91,
+    "avg_dist_stats": {
+      "count": 31228,
+      "min": 0.0,
+      "p10": 70.95,
+      "p25": 79.95,
+      "median": 88.51,
+      "mean": 86.2,
+      "p75": 95.81,
+      "p90": 100.0,
+      "max": 100.0
+    },
+    "spearman_stats": {
+      "count": 31228,
+      "min": -100.0,
+      "p10": 50.64,
+      "p25": 71.69,
+      "median": 84.44,
+      "mean": 77.12,
+      "p75": 91.29,
+      "p90": 94.91,
+      "max": 100.0
+    },
+    "spearman_negative_count": 417,
+    "interval_stats_days": {
+      "count": 31221,
+      "min": 0.04,
+      "p10": 3.23,
+      "p25": 6.86,
+      "median": 10.12,
+      "mean": 12.97,
+      "p75": 16.57,
+      "p90": 24.94,
+      "max": 305.09
+    }
+  },
+  "uncorrected": {
+    "total_fill_rows_raw": 829024,
+    "total_fill_rows_clean": 829019,
+    "total_recs_rows": 31519,
+    "duplicate_timestamps_resolved": 5,
+    "oob_end_pointer_count": 448,
+    "cidx_non_monotonic_transitions": 0,
+    "cidx_gaps": 0,
+    "null_cidx_rows": 19777,
+    "null_max_min_mean_rows": 20254,
+    "null_recs_metrics_rows": 484,
+    "gaps_gt_7d": 249,
+    "gaps_gt_30d": 43,
+    "flatline_runs_ge_50": 134,
+    "unlogged_drops_ge_30pp": 34981,
+    "total_rec0_transitions": 797507,
+    "starts_with_rec1_count": 43,
+    "avg_dist_stats": {
+      "count": 31035,
+      "min": 0.0,
+      "p10": 57.39,
+      "p25": 75.5,
+      "median": 87.03,
+      "mean": 82.09,
+      "p75": 94.83,
+      "p90": 99.75,
+      "max": 100.0
+    },
+    "spearman_stats": {
+      "count": 31035,
+      "min": -100.0,
+      "p10": 31.44,
+      "p25": 64.49,
+      "median": 81.89,
+      "mean": 70.53,
+      "p75": 90.24,
+      "p90": 94.26,
+      "max": 100.0
+    },
+    "spearman_negative_count": 1232,
+    "interval_stats_days": {
+      "count": 31035,
+      "min": 0.21,
+      "p10": 4.13,
+      "p25": 6.97,
+      "median": 10.42,
+      "mean": 13.6,
+      "p75": 16.97,
+      "p90": 25.1,
+      "max": 394.15
+    }
+  },
+  "missing_fill_values_84_99_count": 0,
+  "hotspot_tier_thresholds": {
+    "Critical": 37.51,
+    "High": 28.61,
+    "Moderate": 19.5,
+    "weights": {
+      "overflow_exposure": 0.3,
+      "mean_fill_intensity": 0.25,
+      "fill_velocity": 0.2,
+      "pre_collection_overflow": 0.15,
+      "collection_demand": 0.1
+    }
+  },
+  "cleaning_decisions": [
+    {
+      "id": "DEC-01",
+      "title": "Primary Analytical Source (Corrected)",
+      "summary": "Use Corrected fill and collection files as primary analytical source while preserving UnCorrected files for data-quality comparison and robustness benchmarking.",
+      "impact": "788,590 clean (788,595 raw) Corrected vs 829,019 clean (829,024 raw) UnCorrected readings; unlogged drops reduced from 34,981 to 28,120."
+    },
+    {
+      "id": "DEC-02",
+      "title": "Site-Deduplicated Haversine DBSCAN",
+      "summary": "Deduplicate the 484 containers to their 244 unique (Latitude, Longitude) physical stations before Haversine DBSCAN so co-located pairs/triples do not inflate local density; project cluster labels back to all 484 individual containers.",
+      "impact": "244 unique sites (238 pairs, 5 solo sites, 1 triple site) mapped cleanly back to 484 container identities."
+    },
+    {
+      "id": "DEC-03",
+      "title": "Cycle Segmentation via Rec Cumulative Sum (Avoiding Cidx)",
+      "summary": "Do not group Corrected cycles by Cidx due to 1,988 non-monotonic jumps across 325 containers and 2,779 gaps. Derive cycle_id via Rec.cumsum() and valid End_Pointer slices.",
+      "impact": "Eliminates cycle-merging errors on 325/484 containers while keeping 100% alignment with in-bounds End_Pointer boundaries."
+    },
+    {
+      "id": "DEC-04",
+      "title": "Bounds-Safe End_Pointer Slicing",
+      "summary": "Guard every End_Pointer lookup with 0 <= End_Pointer < len(fill) because trailing collections logged after the last fill reading have End_Pointer == len(fill).",
+      "impact": "Safely prevented out-of-bounds indexing on 443 Corrected and 448 UnCorrected trailing records."
+    },
+    {
+      "id": "DEC-05",
+      "title": "Duplicate Timestamp Resolution",
+      "summary": "Compute raw index-aligned cycle boundaries first, then resolve exact duplicate timestamps by keeping the latest reading at the conflicting minute.",
+      "impact": "Resolved 5 exact same-minute conflicts across containers 3292, 5642, 5931, 10167, and 12696."
+    },
+    {
+      "id": "DEC-06",
+      "title": "Preserve 84\u201399% Top-End Sensor Clamping Characteristic",
+      "summary": "Values 84\u201399% are absent across all 829,024 raw rows (sensor clamps directly from 83% to 100%). Treated explicitly as a physical sensor threshold without synthetic interpolation.",
+      "impact": "0 fabricated values; 51,254 clamped 100% readings tracked explicitly via overflow exposure."
+    },
+    {
+      "id": "DEC-07",
+      "title": "Prefix-Truncated History & Outage Guarding",
+      "summary": "Track the 52 containers whose early noisy histories were trimmed in Corrected files, and exclude >30-day sensor blackouts when computing container fill velocity.",
+      "impact": "52 containers (40,429 early rows); 36 >30-day outages guarded."
+    },
+    {
+      "id": "DEC-08",
+      "title": "Raw Dataset Immutability",
+      "summary": "Original 1,939 files in data/raw/Deliver_data/ remain read-only and untouched; derived artifacts are persisted in data/processed/.",
+      "impact": "100% reproducible pipeline directly verifiable against raw CSV files."
+    }
+  ]
+}
